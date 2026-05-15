@@ -1,0 +1,41 @@
+body {
+	font-family: Arial, sans-serif;
+	text-align: center;
+	background: #E1BF9C;
+	}
+	
+	.room-container {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 20px;
+		padding: 20px;
+	}
+	
+	.room {
+		background: #fff
+		border: #ccc
+		padding : 20px;
+		border-radius: 10px;
+		cursor: pointer;
+		}
+		
+	.occupied {
+		background-color: #EDD9C2;
+	}
+		
+	.available {
+		background-color: #EDD9C2;
+	}
+	
+	.room-info {
+		display: none;
+		position: fixed;
+		top: 20%;
+		left: 30%;
+		background: chocolate;
+		border: 2px solid #333;
+		padding: 20px;
+		border-radius: 10px;
+		z-index: 100;
+		}
+	
